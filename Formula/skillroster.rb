@@ -6,6 +6,12 @@ class Skillroster < Formula
   license "Apache-2.0"
   head "https://github.com/tt-a1i/skillroster.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/tt-a1i/homebrew-skillroster/releases/download/skillroster-1.10.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7d31b1311f3997ef84011220ccd73b83f07bf6b8c6ebb519b2c0b8a9d8068afe"
+    sha256 cellar: :any,                 x86_64_linux: "c1f8208e7377802cdf8a3271a6b2d44727362c21fb28237d85819bcfe34f4bde"
+  end
+
   depends_on "rust" => :build
 
   def install
